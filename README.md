@@ -11,6 +11,7 @@ The AI model runs on your computer. Building the database and some lookups conta
 - Python 3.10
 - Ollama, with the model qwen2.5:7b
 - Java 17 or newer (for PharmCAT)
+- Note that a gVCF is needed
 
 ## Setup
     python3 -m venv .venv
